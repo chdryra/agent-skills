@@ -116,7 +116,7 @@ Read the review output. Check for:
 - Any ❌ rows (missing scenarios) — these must be fixed.
 - Any ⚠️ rows (partial coverage) — evaluate whether they are addressable in code.
 - Any ⚠️ at-risk rows in the review's **Rules** table, and anything the review binned **Fix in this PR** — these must be fixed.
-- Items the review binned **Park** or **Propose** are not gaps and never block. Append each parked item as one line to the project rulebook's parked list in this branch (rule id, what, where, who and date); leave proposals in the review for the human.
+- Items the review binned **Park** or **Propose** are not gaps and never block. Append each parked item as one line to the project's parked list in this branch (rule id, what, where, who and date; the list may sit in the rulebook or in a file the rulebook points to for it); leave proposals in the review for the human.
 
 **⚠️ rows fall into two categories:**
 - **Addressable** — the scenario can be fully implemented in this PR (e.g. missing logic, incomplete handling). Fix these.

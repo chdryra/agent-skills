@@ -140,7 +140,7 @@ Note any gaps, edge cases, or risks (e.g. model-dependent behaviour, missing tes
 
 **Rules (only when the repo has a rulebook).** Judge the diff against every rule id the plan's "Rules touched" names, any rule you think it touches that the plan missed, and the rulebook's per-stack hygiene checks the diff reaches (new write, new listing, new setting, new route, and so on): kept, at risk, or not applicable. Then bin every observation that is not a scenario row:
 - **Fix in this PR** — a rule at risk, or a scenario gap.
-- **Park** — real, cites a rule id, does not block the project's finish line. Name it; the implementer appends it to the rulebook's parked list in the same branch.
+- **Park** — real, cites a rule id, does not block the project's finish line. Name it; the implementer appends it to the project's parked list in the same branch (the list may sit in the rulebook or in a file the rulebook points to for it; a rulebook that says it holds rules only keeps both lists elsewhere).
 - **Propose** — cites no rule. Listed for the human; never blocks, never a ticket.
 
 Nothing on the plan's "Not doing" or "Decisions taken by default" lists is a gap. A review never files a follow-up ticket.
